@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}{% if title %} · {% endif %}Mountain Adventures</title>
+  <meta name="description" content="Fast Packing and Running in New Zealand">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="/">Mountain Adventures</a>
+      <p class="site-tagline">Fast Packing and Running in New Zealand</p>
+      <nav class="site-nav">
+        <a href="/">Home</a>
+        <a href="/posts/">All Posts</a>
+        {% for category in collections.categoryList %}
+        <a href="/category/{{ category | slugify }}/">{{ category }}</a>
+        {% endfor %}
+        <a href="/pages/">Pages</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; {{ site.year }} Mountain Adventures &mdash; Andy Carruthers</p>
+    </div>
+  </footer>
+</body>
+</html>

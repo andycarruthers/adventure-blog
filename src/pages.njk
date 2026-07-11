@@ -1,0 +1,11 @@
+---
+layout: base.njk
+title: Pages
+permalink: /pages/index.html
+---
+<h1>Pages</h1>
+<ul class="post-list">
+  {% for pageItem in collections.sitePages %}
+    <li><a href="{{ pageItem.url }}">{{ pageItem.data.title }}</a></li>
+  {% endfor %}
+</ul>

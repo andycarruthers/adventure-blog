@@ -1,0 +1,17 @@
+{
+  "name": "mountain-adventures",
+  "version": "1.0.0",
+  "description": "Fast Packing and Running in New Zealand",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve",
+    "debug": "DEBUG=Eleventy* eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1",
+    "fast-xml-parser": "^5.9.3",
+    "luxon": "^3.4.4",
+    "turndown": "^7.2.4",
+    "wordpress-autop": "^1.0.2"
+  }
+}

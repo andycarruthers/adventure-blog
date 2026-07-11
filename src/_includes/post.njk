@@ -1,0 +1,24 @@
+---
+layout: base.njk
+---
+<article class="post">
+  <h1>{{ title }}</h1>
+  <p class="post-meta">
+    {{ page.date | postDate }}
+    {% if categories.length %}
+    &middot;
+    {% for category in categories %}
+      <a href="/category/{{ category | slugify }}/">{{ category }}</a>{% if not loop.last %}, {% endif %}
+    {% endfor %}
+    {% endif %}
+  </p>
+  {% if image %}
+  <img class="post-featured-image" src="{{ image }}" alt="">
+  {% endif %}
+  <div class="post-content">
+    {{ content | safe }}
+  </div>
+  {% if tags.length %}
+  <p class="post-tags">Tags: {{ tags | join(", ") }}</p>
+  {% endif %}
+</article>
